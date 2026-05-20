@@ -1,6 +1,6 @@
 # PebbleWalker
 
-A thin client for the PocketWalker emulator that runs on Pebble Time (basalt),
+A thin client for the [PocketWalker](https://github.com/SuperPichu/pocketwalker) emulator that runs on Pebble Time (basalt),
 Pebble 2 Duo (flint), and Pebble Time 2 (emery).
 
 The watch itself is **not** running the emulator. The full PocketWalker emulator

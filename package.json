@@ -1,8 +1,10 @@
 {
   "name": "PebbleWalker",
-  "author": "MakeAwesomeHappen",
+  "author": "SuperPichu",
   "version": "1.0.0",
-  "keywords": ["pebble-app"],
+  "keywords": [
+    "pebble-app"
+  ],
   "private": true,
   "dependencies": {},
   "pebble": {
@@ -10,7 +12,9 @@
     "uuid": "8634fded-5281-4454-bc0f-c2def0a43f78",
     "sdkVersion": "3",
     "enableMultiJS": true,
-    "capabilities": ["configurable"],
+    "capabilities": [
+      "configurable"
+    ],
     "targetPlatforms": [
       "basalt",
       "flint",
